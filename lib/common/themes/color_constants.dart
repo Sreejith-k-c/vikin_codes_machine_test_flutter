@@ -1,0 +1,42 @@
+import 'package:flutter/material.dart';
+
+class ColorTheme {
+  static Color transparent = const Color.fromRGBO(0, 0, 0, 0);
+  static Color white = const Color.fromRGBO(255, 255, 255, 1);
+  static Color black = const Color.fromRGBO(0, 0, 0, 1);
+  static Color grey = const Color.fromRGBO(131, 131, 131, 1);
+  static Color greyTwo = const Color.fromRGBO(86, 86, 86, 1);
+  static Color greyThree = const Color.fromRGBO(146, 146, 146, 1);
+  static Color greyFour = const Color.fromRGBO(143, 143, 143, 1);
+  static Color greyFive = const Color.fromRGBO(138, 138, 138, 1);
+  static Color greySix = const Color.fromRGBO(125, 125, 125, 1);
+  static Color greySeven = const Color.fromRGBO(136, 136, 136, 1);
+  static Color greyEight = const Color.fromRGBO(174, 174, 174, 1);
+  static Color textfieldBlue = const Color.fromRGBO(8, 19, 30, 1);
+  static Color textfieldoutlineBlue = const Color.fromRGBO(28, 51, 71, 1);
+  static Color buttonBlue = const Color.fromRGBO(14, 117, 244, 1);
+  static Color textBlue = const Color.fromRGBO(10, 158, 243, 1);
+  static Color blue = const Color.fromRGBO(36, 137, 231, 1);
+  static Color blueLine = const Color.fromRGBO(28, 51, 71, 1);
+  static Color blueCurve = const Color.fromRGBO(10, 155, 201, 1);
+  static Color blueGradient = const Color.fromRGBO(10, 155, 201, 1);
+  static Color bluefilterBox = const Color.fromRGBO(27, 43, 48, 1);
+  static Color blueFilter = const Color.fromRGBO(14, 116, 244, 1);
+  static Color infocardOne = const Color.fromRGBO(246, 239, 237, 1);
+  static Color infocardTwo = const Color.fromRGBO(169, 201, 197, 1);
+  static Color infocardDark = const Color.fromRGBO(19, 19, 19, 1);
+  static Color infocard = const Color.fromRGBO(15, 15, 15, 1);
+  static Color dark = const Color.fromRGBO(20, 20, 20, 1);
+  static Color green = const Color.fromRGBO(25, 158, 86, 1);
+  static Color verticalLine = const Color.fromRGBO(227, 227, 227, 1);
+  static Color red = const Color.fromRGBO(232, 28, 28, 1);
+  static Color orange = const Color.fromRGBO(219, 110, 64, 1);
+  static Color redshadeTwo = const Color.fromRGBO(234, 98, 98, 1);
+  static Color textBlueTwo = const Color.fromRGBO(28, 96, 226, 1);
+  static Color containerColor = const Color.fromRGBO(8, 19, 30, 1);
+  static Color containerColorwo = const Color.fromRGBO(8, 19, 30, 1);
+  static Color containerColorThree = const Color.fromRGBO(181, 205, 254, 1);
+  static Color gradientYellow = const Color.fromRGBO(255, 214, 10, 1);
+  static Color gradientPurple = const Color.fromRGBO(123, 44, 191, 1);
+  static Color gradientBlue = const Color.fromRGBO(0, 174, 239, 1);
+}
