@@ -245,7 +245,7 @@ class _FilterScreenState extends State<FilterScreen> {
       height: 1,
       decoration: BoxDecoration(
         gradient: LinearGradient(
-          colors: [Colors.transparent, ColorTheme.blueLine, Colors.transparent],
+          colors: [ColorTheme.transparent, ColorTheme.blueLine, ColorTheme.transparent],
           stops: [0.0, 0.5, 1.0],
         ),
       ),

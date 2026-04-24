@@ -1,3 +1,5 @@
+// ignore_for_file: use_build_context_synchronously
+
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
@@ -52,84 +54,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ),
                 child: Column(
                   children: [
-                    // Consumer<ProfileScreenProvider>(
-                    //   builder: (context, provider, child) {
-                    //     final profile = provider.profileModel;
-
-                    //     final firstName = profile.data?.firstName ?? "";
-                    //     final lastName = profile.data?.lastName ?? "";
-                    //     final email = profile.data?.email ?? "";
-                    //     final photo = profile.customerData?.photo;
-
-                    //     return Row(
-                    //       children: [
-                    //         Container(
-                    //           width: screenWidth * 0.22,
-                    //           height: screenWidth * 0.22,
-                    //           decoration: BoxDecoration(
-                    //             color: ColorTheme.black,
-                    //             borderRadius: BorderRadius.circular(
-                    //               AppConstants.borderRadius_30,
-                    //             ),
-                    //             image: photo != null && photo.isNotEmpty
-                    //                 ? DecorationImage(
-                    //                     image: NetworkImage(photo),
-                    //                     fit: BoxFit.cover,
-                    //                   )
-                    //                 : null,
-                    //           ),
-                    //           child: photo == null || photo.isEmpty
-                    //               ? Padding(
-                    //                   padding: EdgeInsets.all(
-                    //                     AppConstants.padding_10,
-                    //                   ),
-                    //                   child: Image.asset(
-                    //                     AssetConstants.profileImage,
-                    //                     fit: BoxFit.contain,
-                    //                   ),
-                    //                 )
-                    //               : null,
-                    //         ),
-
-                    //         SizedBox(width: AppConstants.width_16),
-
-                    //         Expanded(
-                    //           child: Column(
-                    //             crossAxisAlignment: CrossAxisAlignment.start,
-                    //             children: [
-                    //               Text(
-                    //                 "$firstName $lastName",
-                    //                 style: GoogleFonts.poppins(
-                    //                   color: ColorTheme.white,
-                    //                   fontSize: AppConstants.fontSize_20,
-                    //                   fontWeight: FontWeight.w500,
-                    //                 ),
-                    //               ),
-                    //               SizedBox(height: AppConstants.height_4),
-                    //               Text(
-                    //                 email,
-                    //                 style: GoogleFonts.poppins(
-                    //                   color: ColorTheme.containerColorThree,
-                    //                   fontSize: AppConstants.fontSize_14,
-                    //                   fontWeight: FontWeight.w400,
-                    //                 ),
-                    //               ),
-                    //             ],
-                    //           ),
-                    //         ),
-
-                    //         Image.asset(
-                    //           AssetConstants.editIcon,
-                    //           height: AppConstants.height_24,
-                    //           width: AppConstants.width_24,
-                    //         ),
-                    //       ],
-                    //     );
-                    //   },
-                    // ),
                     Consumer<ProfileScreenProvider>(
                       builder: (context, provider, child) {
-                        /// Show loading placeholder before data is fetched
                         if (provider.profileModel.data == null &&
                             provider.profileModel.customerData == null) {
                           return Row(

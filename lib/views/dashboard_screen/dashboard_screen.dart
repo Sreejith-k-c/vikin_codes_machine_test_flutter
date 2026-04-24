@@ -254,7 +254,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
 
                 baselineY: 0,
 
-                backgroundColor: Colors.transparent,
+                backgroundColor: ColorTheme.transparent,
 
                 gridData: FlGridData(
                   show: true,
